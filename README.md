@@ -1,3 +1,7 @@
+# ⚠️ IMPORTANT: PROJECT ARCHIVED
+Development in VC-API ended in December 2026 when the maintainers decided to archive the project. OpenWallet thanks the maintainers and contributors for all of their hard work and effort.
+
+For any questions or issues,  email support@lfdecentralizedtrust.org for assistance.
 
 # OWF VC API Implementation
 
